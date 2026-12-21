@@ -86,6 +86,7 @@ _Model Context Protocol — connect AI to tools and data._
 | [MCP Servers](https://github.com/modelcontextprotocol/servers) | Reference server implementations |
 | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | Build MCP servers in TypeScript |
 | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | Build MCP servers in Python |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents, stored on your computer by default. |
 
 ## Vector Databases
 
